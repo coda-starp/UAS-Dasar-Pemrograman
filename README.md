@@ -1,5 +1,6 @@
 # UAS-Dasar-Pemograman
-Nama Anggota :
+Nama Anggota kelompok :
+
 1.Faad Hinnizar Alkaff  - 26084000005
 
 2.Mauluda Azeem Gunawan - 26084000012
