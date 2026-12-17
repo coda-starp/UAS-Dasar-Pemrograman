@@ -15,8 +15,8 @@ Proyek kelompok mata kuliah **Dasar Pemrograman** (Semester Ganjil 2026/2027).
 
 ## Fitur
 
-- Menambah data buku (kode unik, judul, pengarang, stok)
-- Menambah data anggota (ID unik, nama)
+- Mengedit data buku (Menambah dan Menghapus buku)
+- Mengedit data anggota (Menambah dan Menghapus anggota)
 - Meminjam buku dengan validasi stok, batas pinjam, dan duplikasi judul
 - Mengembalikan buku dengan perhitungan lama pinjam dan denda otomatis
 - Melihat daftar buku yang masih tersedia
